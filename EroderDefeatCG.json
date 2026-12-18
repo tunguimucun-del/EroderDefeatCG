@@ -1,0 +1,7 @@
+{
+  "id":"EroderDefeatCG", "name":"侵蚀者 · 战败 CG", "author":"Hachimi",
+  "version":"v0.2.0", "min_game_version":"0.115.0",
+  "description":"侵蚀者战败镜头 · 四区域 69 张，按敌人及遭遇匹配，未声明的独立事件保留原流程。", 
+  "has_pck":true, "has_dll":true, "affects_gameplay":false,
+  "dependencies":[{"id":"Eroder"}]
+}
